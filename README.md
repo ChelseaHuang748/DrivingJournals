@@ -1,50 +1,72 @@
-# Welcome to your Expo app 👋
+# 🚗 Road Trip Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A personal iOS journey tracking app built with React Native.
 
-## Get started
+The app is designed for road trips and travel, allowing users to record their driving routes, save weather information, and display the currently playing song lyrics through CarPlay.
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+### 🗺️ Journey Tracking
 
-2. Start the app
+* Record driving routes using GPS in real time
+* Support background location tracking
+* Configurable GPS recording interval and accuracy
+* Display the current route on the map
+* Navigation-style map following during a journey
 
-   ```bash
-   npx expo start
-   ```
+### 🌤️ Weather Tracking
 
-In the output, you'll find options to open the app in a
+* Fetch weather information when a journey starts
+* Save weather information together with the journey
+* View the weather conditions when reviewing past journeys
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 📍 Journey History
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* Browse journeys grouped by date
+* View journey distance and duration
+* View the complete GPS route
+* View average speed, maximum speed, and elevation changes
 
-## Get a fresh project
+### 🎵 Lyrics & CarPlay
 
-When you're ready, run:
+* Spotify authentication
+* Get the currently playing song
+* Retrieve song lyrics
+* Display lyrics in real time
+* Support Live Activities
+* Display the current song and lyrics on CarPlay
 
-```bash
-npm run reset-project
-```
+### ⚙️ Settings
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+* Light / Dark / System Theme
+* GPS recording interval
+* GPS accuracy settings
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🛠️ Tech Stack
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+* **React Native**
+* **TypeScript**
+* **Expo**
+* **SQLite**
+* **Zustand**
+* **GPS / Location Services**
+* **Weather API**
+* **Spotify API**
+* **iOS Live Activities**
+* **CarPlay**
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 💡 Project Purpose
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This app was built as a personal project to make road trips more enjoyable and easier to document.
+
+It records the routes and weather conditions during trips, allowing the entire journey to be reviewed later.
+
+It also integrates Spotify, Live Activities, and CarPlay to display the currently playing song and lyrics while driving.
+
+This project provided hands-on experience with:
+
+**React Native + TypeScript + SQLite + GPS + APIs + iOS native features + CarPlay**
