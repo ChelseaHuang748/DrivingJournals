@@ -1,0 +1,1 @@
+export const MAP_GLASS_BORDER_RADIUS = 20;
