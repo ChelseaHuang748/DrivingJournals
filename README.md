@@ -1,72 +1,34 @@
-# 🚗 Road Trip Tracker
+# Driving Journal
 
-A personal iOS journey tracking app built with React Native.
+An iOS road trip app built with React Native and Expo. It records your route and the weather, and shows lyrics for the song playing on Spotify, including on CarPlay.
 
-The app is designed for road trips and travel, allowing users to record their driving routes, save weather information, and display the currently playing song lyrics through CarPlay.
+## Screenshots
 
-## ✨ Features
 
-### 🗺️ Journey Tracking
+<img width="303" height="655" alt="IMG_9796" src="https://github.com/user-attachments/assets/78f10894-9500-4b4a-956e-b6a877548939" />  
+<img width="303" height="655" alt="IMG_9802 2" src="https://github.com/user-attachments/assets/d4f3dd67-e637-4605-8ce9-4a857205716f" />
 
-* Record driving routes using GPS in real time
-* Support background location tracking
-* Configurable GPS recording interval and accuracy
-* Display the current route on the map
-* Navigation-style map following during a journey
+<p><em>Screenshots from an earlier version. The current UI uses a glass-style design.</em></p>
 
-### 🌤️ Weather Tracking
+## Features
 
-* Fetch weather information when a journey starts
-* Save weather information together with the journey
-* View the weather conditions when reviewing past journeys
+- **Journey tracking:** real-time and background GPS, configurable accuracy and interval
+- **Journey history:** route map, distance, duration, average and max speed, elevation change
+- **Weather:** saved with each journey (Open-Meteo)
+- **Lyrics:** synced lyrics for the current Spotify track from multiple providers
+- **Live Activities and CarPlay:** lyrics on the Lock Screen and car display
+- **Backup:** export and import journey data
 
-### 📍 Journey History
+## Tech Stack
 
-* Browse journeys grouped by date
-* View journey distance and duration
-* View the complete GPS route
-* View average speed, maximum speed, and elevation changes
+TypeScript, React Native, Expo, Expo Router, SQLite, Zustand
 
-### 🎵 Lyrics & CarPlay
+## Getting Started
 
-* Spotify authentication
-* Get the currently playing song
-* Retrieve song lyrics
-* Display lyrics in real time
-* Support Live Activities
-* Display the current song and lyrics on CarPlay
+Requires macOS with Xcode and a Spotify developer app.
 
-### ⚙️ Settings
+1. `yarn install`
+2. In the Spotify developer dashboard, add `drivingjournal://spotify-callback` as a redirect URI
+3. Create a `.env` file: `EXPO_PUBLIC_SPOTIFY_CLIENT_ID=your_client_id`
+4. `yarn ios`
 
-* Light / Dark / System Theme
-* GPS recording interval
-* GPS accuracy settings
-
----
-
-## 🛠️ Tech Stack
-
-* **React Native**
-* **TypeScript**
-* **Expo**
-* **SQLite**
-* **Zustand**
-* **GPS / Location Services**
-* **Weather API**
-* **Spotify API**
-* **iOS Live Activities**
-* **CarPlay**
-
----
-
-## 💡 Project Purpose
-
-This app was built as a personal project to make road trips more enjoyable and easier to document.
-
-It records the routes and weather conditions during trips, allowing the entire journey to be reviewed later.
-
-It also integrates Spotify, Live Activities, and CarPlay to display the currently playing song and lyrics while driving.
-
-This project provided hands-on experience with:
-
-**React Native + TypeScript + SQLite + GPS + APIs + iOS native features + CarPlay**
