@@ -4,10 +4,13 @@ An iOS road trip app built by a two-person team with React Native and Expo.
 
 
 ## Team and My Role
-My responsibilities:
 
-- **Lyrics:** fetching lyrics and syncing them with the current Spotify track
-- **Journey detail page:** showing the recorded details of a single trip
+A two-person project. My teammate set up the project and built GPS tracking and SQLite storage. I built the rest:
+
+- **Lyrics:** Spotify authentication, lyrics fetching and sync, Live Activities and CarPlay display
+- **Maps and journeys:** route display and journey detail page
+- **Data:** weather recording, backup export and import
+- **UI:** settings page and glass-style design
 
   
 ## Screenshots
