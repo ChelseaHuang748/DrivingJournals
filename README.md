@@ -1,12 +1,20 @@
 # Driving Journal
 
-An iOS road trip app built with React Native and Expo. It records your route and the weather, and shows lyrics for the song playing on Spotify, including on CarPlay.
+An iOS road trip app built by a two-person team with React Native and Expo.
 
+
+## Team and My Role
+My responsibilities:
+
+- **Lyrics:** fetching lyrics and syncing them with the current Spotify track
+- **Journey detail page:** showing the recorded details of a single trip
+
+  
 ## Screenshots
 
 
-<img width="303" height="655" alt="IMG_9796" src="https://github.com/user-attachments/assets/78f10894-9500-4b4a-956e-b6a877548939" />  
-<img width="303" height="655" alt="IMG_9802 2" src="https://github.com/user-attachments/assets/d4f3dd67-e637-4605-8ce9-4a857205716f" />
+<img width="303" height="655" alt="Journey detail screen" src="https://github.com/user-attachments/assets/78f10894-9500-4b4a-956e-b6a877548939" />  
+<img width="303" height="655" alt="Lyrics screen" src="https://github.com/user-attachments/assets/d4f3dd67-e637-4605-8ce9-4a857205716f" />
 
 <p><em>Screenshots from an earlier version. The current UI uses a glass-style design.</em></p>
 
